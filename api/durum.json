@@ -1,0 +1,67 @@
+{
+ "surum": 1,
+ "son_kontrol": "2026-12-12T02:13:08+03:00",
+ "son_degisiklik": "2026-12-12T02:13:08+03:00",
+ "ilan_sayisi": 234,
+ "etkinlik_sayisi": 233,
+ "duyuru_sayisi": 41,
+ "kaynaklar": [
+  {
+   "kod": "kariyerkapisi",
+   "ad": "Kariyer Kapısı",
+   "url": "https://kariyerkapisi.gov.tr/isealim",
+   "durum": "hata",
+   "hata": "HTTPSConnectionPool(host='api.kariyerkapisi.gov.tr', port=443): Max retries exceeded with url: /api/ilan/GetIseAlimPage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.kariyerkapisi.gov.tr', port=443) at 0x7aa09f6eeb10>, 'Connection to api.kariyerkapisi.gov.tr timed out. (connect timeout=1",
+   "son_basari": "2026-11-25T14:43:53+03:00",
+   "adet": 6,
+   "sure_sn": 25.4
+  },
+  {
+   "kod": "ilangovtr",
+   "ad": "ilan.gov.tr",
+   "url": "https://www.ilan.gov.tr/ilan/tum-ilanlar/personel-alimi?ats=5",
+   "durum": "ok",
+   "adet": 152,
+   "son_basari": "2026-12-12T02:13:08+03:00",
+   "sure_sn": 7.8
+  },
+  {
+   "kod": "kamuilan",
+   "ad": "Kamu İlan",
+   "url": "https://kamuilan.sbb.gov.tr/",
+   "durum": "hata",
+   "hata": "403 Client Error: Forbidden for url: https://kamuilan.sbb.gov.tr/",
+   "son_basari": "2026-11-25T14:43:53+03:00",
+   "adet": 22,
+   "sure_sn": 1.2
+  },
+  {
+   "kod": "yerelyonetim",
+   "ad": "Yerel Yönetimler",
+   "url": "https://yerelyonetimler.csb.gov.tr/duyurular",
+   "durum": "hata",
+   "hata": "HTTPSConnectionPool(host='yerelyonetimler.csb.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by ConnectTimeoutError(<HTTPSConnection(host='yerelyonetimler.csb.gov.tr', port=443) at 0x7aa09f21da00>, 'Connection to yerelyonetimler.csb.gov.tr timed out. (connect timeout=12)'))",
+   "son_basari": "2026-11-25T14:43:53+03:00",
+   "adet": 9,
+   "sure_sn": 24.3
+  },
+  {
+   "kod": "iskur",
+   "ad": "İŞKUR",
+   "url": "https://www.iskur.gov.tr/ilanlar/",
+   "durum": "ok",
+   "adet": 107,
+   "son_basari": "2026-12-12T02:13:08+03:00",
+   "sure_sn": 211.9
+  },
+  {
+   "kod": "osym",
+   "ad": "ÖSYM",
+   "url": "https://www.osym.gov.tr/",
+   "durum": "ok",
+   "adet": 501,
+   "son_basari": "2026-12-12T02:13:08+03:00",
+   "sure_sn": 3.7
+  }
+ ]
+}
